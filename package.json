@@ -1,0 +1,24 @@
+{
+  "name": "freecodecamp",
+  "version": "1.0.0",
+  "description": "learning",
+  "keywords": [
+    "aaa"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "aaa"
+  },
+  "license": "ISC",
+  "author": "basselhmd844",
+  "type": "commonjs",
+  "main": "app",
+  "scripts": {
+    "test": "app"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "loadash": "^1.0.0",
+    "lodash": "^4.18.1"
+  }
+}
